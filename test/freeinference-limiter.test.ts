@@ -4,7 +4,7 @@ import { chaosMonkeyPass, mulberry32, formatDamageReport } from "@army/simian";
 // ─────────────────────────────────────────────────────────────────────────
 // Arena chaos over the freeinference limiter integration (2026-11-02).
 //
-// The estate's freeinference concurrency integration has three load-bearing
+// The Pens's freeinference concurrency integration has three load-bearing
 // surfaces that must hold UNDER CHAOS — i.e. for ANY random draw of service
 // degradation:
 //   1. the built-in cap seed (freeinference: 2) survives resets and setting
@@ -47,7 +47,7 @@ describe("arena × freeinference limiter integration (random degradation)", () =
 			expect(() => ({
 				probability: 0.25,
 				hardKillChance: 0.5,
-				scope: ["estate/"],
+				scope: ["Pens/"],
 			})).not.toThrow();
 		});
 	}

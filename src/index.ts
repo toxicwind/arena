@@ -11,7 +11,7 @@
  *   - 15% of trials add a gorilla whole-cell outage,
  *   - runs the SUT and requires its invariant to hold anyway.
  *
- * This is the estate's "hypothesize, inject, measure" loop in test form: the
+ * This is the Pens's "hypothesize, inject, measure" loop in test form: the
  * SUT's invariant IS the steady-state hypothesis.
  */
 import { chaosMonkeyPass, mulberry32, type ChaosMonkeyConfig, type DamageReport } from "@army/simian";

@@ -5,7 +5,7 @@ import { chaosMonkeyPass, mulberry32 } from "@army/simian";
 // Arena chaos over the trio bge-m3 semantic integration (2026-11-02).
 //
 // The trio semantic channels (rerank, code-sim, product-sim) and the
-// freeinference limiter are the estate's newest integrations. Under CHAOS —
+// freeinference limiter are the Pens's newest integrations. Under CHAOS —
 // random degradation of the underlying lanes — these invariants must hold:
 //   * SEMANTIC channel fails OPEN: bge-m3 down → empty result, never throw
 //     (an agent's search degrades gracefully).
